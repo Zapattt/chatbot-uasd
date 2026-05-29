@@ -1,0 +1,60 @@
+/* ── MessageBubble.module.css ── */
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.rowUser { flex-direction: row-reverse; }
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarBot  { background: var(--uasd-blue); color: #fff; }
+.avatarUser { background: var(--bg-secondary); color: var(--text-secondary); }
+
+.bubble {
+  max-width: 75%;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-lg);
+  font-size: 13.5px;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.bubbleBot {
+  background: var(--bg-primary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-top-left-radius: 4px;
+}
+
+.bubbleUser {
+  background: var(--uasd-blue);
+  color: #f0f5ff;
+  border-top-right-radius: 4px;
+}
+
+.bubbleError {
+  background: #fff1f0;
+  border-color: #ffc9c5;
+  color: #c0392b;
+}
+
+@media (prefers-color-scheme: dark) {
+  .bubbleError {
+    background: #3d1a17;
+    border-color: #7a2e28;
+    color: #f87171;
+  }
+}
